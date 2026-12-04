@@ -1,6 +1,6 @@
 # 部署 Wiki — 奥术垂钓师 Arcane Reelax
 
-> 适用版本：0.26.x ｜ 技术栈：Node.js 20+ / Fastify 5 / Drizzle ORM / PostgreSQL 16+ / React（管理后台）
+> 适用版本：0.27.x ｜ 技术栈：Node.js 20+ / Fastify 5 / Drizzle ORM / PostgreSQL 16+ / React（管理后台）
 > 本文档覆盖本地开发、生产部署、HTTP 内网部署、数据库迁移与备份、测试模式、升级流程与常见故障。
 
 ---
